@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="NuGet.config" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="Simple.Documents.Sample/Simple.Documents.Sample.csproj" />
+    <Project Path="Simple.Documents.Sdk/Simple.Documents.Sdk.csproj" />
+  </Folder>
+</Solution>

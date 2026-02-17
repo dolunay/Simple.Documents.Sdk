@@ -1,0 +1,9 @@
+<Project>
+  <PropertyGroup>
+    <!-- MSBuild SDK name/version for diagnostics -->
+    <SimpleDocumentsSdkVersion>1.0.0</SimpleDocumentsSdkVersion>
+  </PropertyGroup>
+
+  <!-- Import the SDK project's props if present (no-op otherwise). -->
+  <Import Project="$(MSBuildThisFileDirectory)..\..\..\..\..\Simple.Documents.Sdk\Sdk\Simple.Documents.Sdk.props" Condition="Exists('$(MSBuildThisFileDirectory)..\..\..\..\..\Simple.Documents.Sdk\Sdk\Simple.Documents.Sdk.props')" />
+</Project>

@@ -1,0 +1,4 @@
+<Project>
+  <!-- Import the SDK project's targets if present (no-op otherwise). -->
+  <Import Project="$(MSBuildThisFileDirectory)..\..\..\..\..\Simple.Documents.Sdk\Sdk\Simple.Documents.Sdk.targets" Condition="Exists('$(MSBuildThisFileDirectory)..\..\..\..\..\Simple.Documents.Sdk\Sdk\Simple.Documents.Sdk.targets')" />
+</Project>

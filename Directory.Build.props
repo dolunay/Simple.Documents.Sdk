@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- Allow SDK-style reference `Sdk="Simple.Documents.Sdk/1.0.0"` to resolve from the repo without installing globally. -->
+    <MSBuildSDKsPath>$(MSBuildProjectDirectory)\packages\sdks\</MSBuildSDKsPath>
+  </PropertyGroup>
+</Project>

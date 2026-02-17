@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <None Include="Sdk\Sdk.props" Pack="true" PackagePath="Sdk\" />
+    <None Include="Sdk\Sdk.targets" Pack="true" PackagePath="Sdk\" />
+
+    <!-- Some resolvers/tooling also look under build/ -->
+    <None Include="Sdk\Sdk.props" Pack="true" PackagePath="build\" />
+    <None Include="Sdk\Sdk.targets" Pack="true" PackagePath="build\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Sdk\" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFrameworks>net10.0;net9.0;net8.0</TargetFrameworks>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <IsPackable>true</IsPackable>
+    <PackageId>Simple.Documents.Sdk</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Simple.Documents</Authors>
+    <Description>MSBuild SDK for Simple.Documents</Description>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+  </PropertyGroup>
+
+</Project>
