@@ -9,14 +9,13 @@
     <None Include="Sdk\Sdk.targets" Pack="true" PackagePath="build\" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Sdk\" />
-  </ItemGroup>
-
   <PropertyGroup>
-    <TargetFrameworks>net10.0;net9.0;net8.0</TargetFrameworks>
+    <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
 
     <IsPackable>true</IsPackable>
     <PackageId>Simple.Documents.Sdk</PackageId>

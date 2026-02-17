@@ -4,36 +4,4 @@
   </PropertyGroup>
 
   <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />
-
-  <PropertyGroup>
-    <GenerateDocsMd Condition="'$(GenerateDocsMd)'==''">false</GenerateDocsMd>
-    <GenerateDocsHtml Condition="'$(GenerateDocsHtml)'==''">false</GenerateDocsHtml>
-    <DocsOutputDir Condition="'$(DocsOutputDir)'==''">$(BaseIntermediateOutputPath)docs\</DocsOutputDir>
-    <DocsProjectName Condition="'$(DocsProjectName)'==''">$(AssemblyName)</DocsProjectName>
-  </PropertyGroup>
-
-  <Target Name="_SimpleDocuments_EnsureXmlDoc"
-          Condition="'$(GenerateDocsMd)'=='true' Or '$(GenerateDocsHtml)'=='true'">
-    <PropertyGroup>
-      <GenerateDocumentationFile>true</GenerateDocumentationFile>
-    </PropertyGroup>
-  </Target>
-
-  <Target Name="GenerateDocsMd" AfterTargets="Build"
-          DependsOnTargets="_SimpleDocuments_EnsureXmlDoc"
-          Condition="'$(GenerateDocsMd)'=='true'">
-    <MakeDir Directories="$(DocsOutputDir)" />
-    <WriteLinesToFile File="$(DocsOutputDir)$(DocsProjectName).md"
-                      Overwrite="true"
-                      Lines="@($([System.String]::Copy('# ' + '$(DocsProjectName)' + [System.Environment]::NewLine + [System.Environment]::NewLine + 'Generated from XML documentation: ' + '$(DocumentationFile)' + [System.Environment]::NewLine)))" />
-  </Target>
-
-  <Target Name="GenerateDocsHtml" AfterTargets="Build"
-          DependsOnTargets="_SimpleDocuments_EnsureXmlDoc"
-          Condition="'$(GenerateDocsHtml)'=='true'">
-    <MakeDir Directories="$(DocsOutputDir)" />
-    <WriteLinesToFile File="$(DocsOutputDir)$(DocsProjectName).html"
-                      Overwrite="true"
-                      Lines="@($([System.String]::Copy('<!doctype html><html><head><meta charset=\"utf-8\" /><title>' + '$(DocsProjectName)' + '</title></head><body><h1>' + '$(DocsProjectName)' + '</h1><p>Generated from XML documentation: ' + '$(DocumentationFile)' + '</p></body></html>')))" />
-  </Target>
 </Project>

@@ -3,8 +3,5 @@
 
   <PropertyGroup>
     <SimpleDocumentsSdkPropsImported>true</SimpleDocumentsSdkPropsImported>
-    <GenerateDocsMd Condition="'$(GenerateDocsMd)'==''">false</GenerateDocsMd>
-    <GenerateDocsHtml Condition="'$(GenerateDocsHtml)'==''">false</GenerateDocsHtml>
-    <DocsOutputDir Condition="'$(DocsOutputDir)'==''">$(BaseIntermediateOutputPath)docs\</DocsOutputDir>
   </PropertyGroup>
 </Project>

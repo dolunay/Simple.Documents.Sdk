@@ -1,6 +1,5 @@
 <Project>
   <PropertyGroup>
-    <!-- Allow SDK-style reference `Sdk="Simple.Documents.Sdk/1.0.0"` to resolve from the repo without installing globally. -->
-    <MSBuildSDKsPath>$(MSBuildProjectDirectory)\packages\sdks\</MSBuildSDKsPath>
+    <!-- Intentionally empty. NuGet MSBuild SDK resolver will load `Simple.Documents.Sdk/1.0.0` from `NuGet.config` sources. -->
   </PropertyGroup>
 </Project>

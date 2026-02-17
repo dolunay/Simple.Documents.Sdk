@@ -1,20 +1,8 @@
 ﻿<Project Sdk="Simple.Documents.Sdk/1.0.0">
 
 	<PropertyGroup>
-		<TargetFrameworks>net10.0;net9.0;net8.0</TargetFrameworks>
+		<TargetFramework>net10.0</TargetFramework>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
-		<OutputType>module</OutputType>
-
-		<GenerateDocsMd>true</GenerateDocsMd>
-		<GenerateDocsHtml>true</GenerateDocsHtml>
-
-		<ProduceReferenceAssembly>false</ProduceReferenceAssembly>
-		<ProduceDocumentationFile>false</ProduceDocumentationFile>
-		<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-		<GenerateRuntimeConfigurationFiles>false</GenerateRuntimeConfigurationFiles>
-		<GenerateDependencyFile>false</GenerateDependencyFile>
-		<CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
 	</PropertyGroup>
-
 </Project>
